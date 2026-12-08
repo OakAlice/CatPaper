@@ -3,6 +3,9 @@ Determining the effect of the anti-predation "CatBib" on the behavioural profile
 
 ![Graphical Abstract](Manuscript/Figures/Graphical_Abstract.png)
 
+## Publication
+O Wilson, N Galea, D Schoeman, J Annett, C Clemente. (2026) Conservation gains at minor movement costs: Evaluating a cat-borne predation deterrent. Applied Animal Behaviour Science. https://www.sciencedirect.com/science/article/pii/S0168159126001887?via%3Dihub
+
 ## Data
 Free-roaming data was collected in 2019 by Nicole Galea. Labelled data was collected by me in 2024. Will be made available when I find somewhere free and stable to upload it.
 
